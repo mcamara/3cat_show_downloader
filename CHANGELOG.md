@@ -1,3 +1,7 @@
+## 1.2.1 - 2026-12-07
+
+- Add ARM64 release binaries for macOS (Apple Silicon) and Linux.
+
 ## 1.2.0 - 2026-03-19
 
 - Add yt-dlp as an optional download backend: when `yt-dlp` is found on PATH it is used instead of the built-in HTTP downloader. The CCMA/3cat extractor built into yt-dlp handles format selection and subtitle extraction internally, so no prior API call is made. Subtitle embedding (`SubtitleMode::Embed`) forces Matroska output (`--merge-output-format mkv`) for consistency with the ffmpeg path. If yt-dlp is not installed the existing behaviour is unchanged.
